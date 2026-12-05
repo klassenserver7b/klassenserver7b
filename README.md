@@ -9,7 +9,7 @@
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://github.com/klassenserver7b" target="_blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="klassenserver7b" height="30" width="40" /></a>
-<a href="https://matrix.to/#/@felix:fmoelle.de" target="_blank"><img align="center" src="https://matrix.org/images/matrix-logo-white.svg" alt="klassenserver7b" height="30" width="40" /></a>
+<a href="https://matrix.to/#/@prepe:fmoelle.de" target="_blank"><img align="center" src="https://matrix.org/images/matrix-logo-white.svg" alt="klassenserver7b" height="30" width="40" /></a>
 <a href="mailto:coding@fmoelle.de" target="_blank"><img align="center" src="https://api.iconify.design/material-symbols/alternate-email.svg?color=white" alt="klassenserver7b" height="30" width="40" /></a>
 </p>
 
