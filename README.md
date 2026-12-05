@@ -1,6 +1,6 @@
 # Hi 👋, I'm prepe
 
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=klassenserver7b&label=Profile views&color=0e75b6&style=flat" alt="klassenserver7b" /> </p>
+![Profile views](https://views.igorkowalczyk.dev/api/badge/@klassenserver7b?style=classic)
 
 - 🔭 I'm currently working on **danceinterpreter-rs, foodly-backend and mixxx mappings**
 
